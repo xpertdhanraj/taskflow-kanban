@@ -1,0 +1,17 @@
+{
+  "name": "taskflow-kanban",
+  "version": "1.0.0",
+  "description": "A full-stack Kanban task manager built with Node.js, Express and vanilla JavaScript.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": ["kanban", "express", "rest-api", "full-stack"],
+  "author": "Dhanraj Kumar",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

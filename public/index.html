@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow · Kanban Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>TaskFlow</h1>
+      <p class="sub">Drag tasks between columns to update their status.</p>
+    </div>
+    <div class="progress" title="Completion">
+      <div class="bar"><span id="progress-fill"></span></div>
+      <span id="progress-text">0% done</span>
+    </div>
+  </header>
+
+  <form id="task-form" autocomplete="off">
+    <input id="title" placeholder="What needs to be done?" maxlength="120" required />
+    <input id="description" placeholder="Description (optional)" />
+    <select id="priority">
+      <option value="low">Low</option>
+      <option value="medium" selected>Medium</option>
+      <option value="high">High</option>
+    </select>
+    <button type="submit">Add task</button>
+  </form>
+
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search tasks..." />
+    <span id="error" role="alert"></span>
+  </div>
+
+  <main class="board">
+    <section class="column" data-status="todo"><h2>To Do <span class="count"></span></h2><div class="list"></div></section>
+    <section class="column" data-status="in-progress"><h2>In Progress <span class="count"></span></h2><div class="list"></div></section>
+    <section class="column" data-status="done"><h2>Done <span class="count"></span></h2><div class="list"></div></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
